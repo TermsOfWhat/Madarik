@@ -7,8 +7,6 @@ node_modules/*
 /build
 
 # Environment
-.env*
-.env.local
 .env.*.local
 
 # SSL
@@ -26,7 +24,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 *.suo
@@ -50,3 +47,4 @@ yarn-error.log*
 # Optional stylelint cache
 .stylelintcache
 
+config.bat
